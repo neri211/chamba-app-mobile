@@ -1,50 +1,57 @@
-# Welcome to your Expo app 👋
+# Chamba App — Marketplace de Servicios a Domicilio
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicación móvil que conecta clientes con prestadores de servicios (plomeros, electricistas, y otros oficios) en tiempo real. Este repositorio contiene el frontend, desarrollado con React Native y Expo.
 
-## Get started
+> 🔗 Backend de este proyecto: [chamba-api-backend](https://github.com/neri211/chamba-api-backend)
 
-1. Install dependencies
+## Funcionalidades
 
-   ```bash
-   npm install
-   ```
+- Registro e inicio de sesión de clientes y prestadores de servicio
+- Búsqueda de prestadores por tipo de servicio y ubicación
+- Integración con Google Maps para localización en tiempo real
+- Navegación por pestañas (tabs) para clientes y prestadores
+- Consumo de API REST conectada al backend en Spring Boot
 
-2. Start the app
+## Stack técnico
 
-   ```bash
-   npx expo start
-   ```
+- **Framework:** React Native (Expo, Expo Router)
+- **Lenguaje:** TypeScript
+- **Mapas:** Google Maps API
+- **Comunicación con backend:** REST API (ver [chamba-api-backend](https://github.com/neri211/chamba-api-backend))
 
-In the output, you'll find options to open the app in a
+## Capturas de pantalla
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+<!-- Agrega aquí 2-3 capturas del app, por ejemplo: -->
+<!-- ![Pantalla principal](./screenshots/home.png) -->
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Cómo correr el proyecto
 
-## Get a fresh project
-
-When you're ready, run:
+1. Clona el repositorio
 
 ```bash
-npm run reset-project
+   git clone https://github.com/neri211/chamba-app-mobile.git
+   cd chamba-app-mobile
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. Instala dependencias
 
-## Learn more
+```bash
+   npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+3. Inicia la app
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+   npx expo start
+```
 
-## Join the community
+4. Escanea el código QR con Expo Go, o corre en un emulador Android/iOS.
 
-Join our community of developers creating universal apps.
+## Estado del proyecto
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+🚧 En desarrollo activo — próximas mejoras: sistema de calificaciones, notificaciones push, historial de servicios.
+
+## Autor
+
+**Neri Alberto Rubio Galicia**
+[LinkedIn](https://www.linkedin.com/in/neri-rubio) · [GitHub](https://github.com/neri211)
